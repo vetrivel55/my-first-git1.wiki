@@ -3,4 +3,4 @@
 # **WELCOME**
 
 *click to go to MESSAGE*
-[message page][message-page]]
+https://github.com/vetrivel55/my-first-git1/wiki/message-page
